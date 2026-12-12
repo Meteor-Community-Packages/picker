@@ -7,7 +7,7 @@ Package.describe({
 });
 
 Npm.depends({
-  'path-to-regexp': '6.2.2'
+  'path-to-regexp': '6.3.0'
 });
 
 function configurePackage(api) {
