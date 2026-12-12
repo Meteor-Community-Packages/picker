@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.1 - 2026-12-12
+
+* Updated `path-to-regexp` from 6.2.2 to 6.3.0.
+
 ## v2.0.0 - 2026-07-15
 
 * Meteor 3 compatibility.
